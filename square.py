@@ -1,0 +1,8 @@
+numbers = [1, 2, 3, 4, 5]
+def square(x):
+    return x ** 2
+numbers_squared = map(square, numbers)
+print(list(numbers_squared))
+
+numbers_squared = map(lambda x : x ** 2, numbers)
+print(list(numbers_squared))

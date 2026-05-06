@@ -1,0 +1,7 @@
+fout=open("book.txt", "w")
+fout.write("welcome to the world of programmers")
+fout.close()
+f=open("book.txt","r")
+str=f.read()
+print(str)
+f.close()
